@@ -41,4 +41,13 @@ En esta practica hay que buscar una imagen de una persona en Pixabay que sea ade
 
 # Proyecto 5 : Selección por colores: ramas y nubes.
 
+En este proyecto el profesor nos proporciona 2 imágenes , una de unas ramas con un fondo de cielo claro y una imagen de un cielo nublado , hay que tomar como base la foto de las ramas y usando las herramientas de Gimp hay que seleccionar el fondo claro y una vez seleccionado se intercambia por la foto de las nubes por capas para intercalar las dos imagenes.
+
+<img width="1486" height="991" alt="image" src="https://github.com/user-attachments/assets/c9501b1c-3405-47c2-bf2d-a5947114728b" />
+
+<img width="1486" height="991" alt="image" src="https://github.com/user-attachments/assets/29edef39-cf47-4e1d-b320-7f1cb91d1d76" />
+
+<img width="1408" height="939" alt="image" src="https://github.com/user-attachments/assets/af2e1ff7-598f-47f5-a79b-bea936b0a07f" />
+
+
 
