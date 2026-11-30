@@ -1,10 +1,10 @@
-# Imagen digital
+# Imagen digital.
 
 <img width="745" height="419" alt="image" src="https://github.com/user-attachments/assets/26e7df34-c439-4d2c-a5a0-8b3ed31c42c6" />
 
 El apartado de Imagen digital consiste en editar imágenes usando programas para retocar algunos aspectos o modificarlas mas profundamente , consiste en dos programas : Gimp y Inkscape , ambos programas cumplen funciones similares pero cada uno tiene sus características especificas . Voy a comenzar por GIMP
 
-# GIMP
+# GIMP.
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b6632100-667c-410a-915f-9d96434dde6e" />
 
@@ -12,14 +12,33 @@ GIMP es un programa de edición de imágenes digitales, gratuito y de código ab
 
 # Proyecto 1 : Tuneado de zapatilla.
 
-La practica consiste en tunear una zapatilla, seleccionando zonas de color similar y luego cambiando su color o modificando su textura usando las herramientas de GIMP como () y las texturas que podemos coger de pixabay o usar las que da el profesor de base en la practica . Esta practica nos enseña lo básico de GIMP y a usar mapas de capas .
+La practica consiste en tunear y Re colorear una zapatilla, seleccionando zonas de color similar y luego cambiando su color o modificando su textura usando las herramientas de GIMP como () y las texturas que podemos coger de pixabay o usar las que da el profesor de base en la practica . Esta practica nos enseña lo básico de GIMP y a usar mapas de capas .
 
 <img width="655" height="544" alt="image" src="https://github.com/user-attachments/assets/ad2739a1-3e30-4886-a944-97716eeb2a6f" />
 
-# Proyecto 2 : Decorar ciudad
 
-# Proyecto 3 : Silueta
+# Proyecto 2 : Decorar ciudad.
 
-# Proyecto 4 : Retrato en blanco y negro
+La practica consiste en tunear , retocar y cambiar o añadir elementos de la ciudad en la que nos dan , seleccionando zonas y cambiándolas por ejemplo quitar unos cables de trasmisión o quitar un a puerta para poner una pared para esto se usan las herramientas de GIMP , tenemos que poner imágenes para modificar la ciudad que tenemos que coger de pixabay . Esta practica nos enseña los retoques avanzados .
 
-# Proyecto 5 : Selección por colores: ramas y nubes
+<img width="1486" height="991" alt="image" src="https://github.com/user-attachments/assets/d9e622d2-ef15-4b58-8b1b-c3390299c748" />
+
+
+<img width="1408" height="939" alt="image" src="https://github.com/user-attachments/assets/68b48ad9-f4da-43e1-815f-6faac889f573" />
+
+
+# Proyecto 3 : Silueta.
+
+En esta practica hay que buscar una imagen de una persona en Pixabay que sea adecuada para la tarea, usando las herramientas de GIMP hay que poner todo el contorno y interior de la silueta en un negro liso.
+
+<img width="1601" height="991" alt="image" src="https://github.com/user-attachments/assets/2ed451e2-a841-49f8-9e21-072434783f6f" />
+
+<img width="1601" height="991" alt="image" src="https://github.com/user-attachments/assets/1247d4c8-c7e9-414f-b87d-4124001df2fd" />
+
+# Proyecto 4 : Retrato en blanco y negro.
+
+En esta practica hay que buscar una imagen de una persona en Pixabay que sea adecuada para la tarea, usando las herramientas de GIMP hay que
+
+# Proyecto 5 : Selección por colores: ramas y nubes.
+
+
