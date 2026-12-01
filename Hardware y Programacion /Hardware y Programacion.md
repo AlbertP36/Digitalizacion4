@@ -1,4 +1,4 @@
-# Hardware y Programación
+# Hardware y Programación.
 
 .
 
@@ -12,7 +12,7 @@
 .
 
 
-## Programación 
+## Programación.
 
 .
 
