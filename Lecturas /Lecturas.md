@@ -1,11 +1,11 @@
-# Lecturas
+# Lecturas.
 
 .
 
 .
 
 
-## Lectura 1
+## Lectura 1 : Tus bitcoins son claves.
 
 .
 
