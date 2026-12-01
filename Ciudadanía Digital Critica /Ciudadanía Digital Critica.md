@@ -23,3 +23,13 @@ https://docs.google.com/document/d/19Kwpj5_27By17lZ3zYacAmRJ7DqXjDyj8up9vA5cYOE/
 <img width="590" height="580" alt="image" src="https://github.com/user-attachments/assets/420ddef4-321a-4fdd-9203-01086e178b3a" />
 
 <img width="1484" height="991" alt="image" src="https://github.com/user-attachments/assets/f0cb4bee-88bf-4df4-b84e-c823d0d51fe7" />
+
+## Encriptacion.
+
+La encriptación es un proceso que transforma la información en un código imposible de leer para quienes no tienen la clave necesaria para descifrarla. Se utiliza para proteger datos, mensajes, contraseñas y archivos, tanto en Internet como en otros distintos dispositivos. Es importante porque ayuda a mantener nuestra privacidad, evita que personas no autorizadas accedan a información personal y protege los datos durante su envío o almacenamiento. Gracias a ella, muchas comunicaciones y operaciones digitales son más seguras. Para aprovecharla correctamente, debemos utilizar aplicaciones y servicios que cuenten con cifrado, proteger nuestras contraseñas, mantener nuestros dispositivos actualizados y evitar compartir información sensible en plataformas poco seguras. De esta forma, contribuimos a proteger nuestra privacidad en el mundo digital.
+
+### Practica
+
+En clase hicimos una practica usando nuestros conocimientos en encriptación, en la practica había que hablar por mensajes encriptados con otro compañero que preferiblemente estuviese lejos de ti , para esto había que usar un traductor en el cual había que  poner tanto la clave publica cómo privada. (El comentario donde se había realizado la practica esta borrado asique no puedo recuperar los mensajes enviados a mi compañero ni los suyos a mi).
+
+<img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/8168eb5c-a087-446f-8840-a32d2e59c712" />
