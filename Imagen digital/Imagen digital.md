@@ -63,5 +63,8 @@ El dibujo con Inkscape se realiza mediante gráficos vectoriales, utilizando her
 
 La vectorización con Inkscape consiste en convertir una imagen normal, como una fotografía o un dibujo, en una imagen vectorial formada por líneas, curvas y formas. Este proceso permite ampliar o reducir la imagen sin que pierda calidad. Inkscape dispone de una herramienta llamada «Vectorizar mapa de bits», que permite transformar imágenes en vectores de forma automática. También se pueden modificar los colores, las formas y los detalles para conseguir el resultado deseado. Es una función muy útil para convertir dibujos, crear logotipos y mejorar imágenes para utilizarlas en diferentes diseños.
 
+## Proyecto puerta.
+
+Como proyecto final del apartado de Imagen Digital , el profesor nos propuso el proyecto final de
 
 
