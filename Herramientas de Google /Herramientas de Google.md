@@ -1,8 +1,19 @@
 # Herramientas de Google.
 
-Las herramientas de Google son un conjunto de aplicaciones y servicios digitales diseñados para facilitar tareas como buscar información, comunicarse, estudiar, trabajar y organizarse. Entre las más conocidas se encuentran Google Drive, Gmail, Google Docs, Google Maps, Google Classroom y Google Calendar. Son importantes porque permiten acceder fácilmente a información, compartir archivos, trabajar en equipo y organizar tareas desde distintos dispositivos. Además, muchas de ellas están conectadas entre sí, lo que facilita el trabajo y el aprendizaje tanto en el ámbito escolar como en el personal. Para aprovecharlas correctamente, debemos aprender a utilizar sus funciones, organizar nuestros archivos, compartir documentos de forma segura y aprovechar sus herramientas colaborativas. De esta manera, podemos mejorar nuestra productividad y hacer un uso más eficiente de la tecnología.
+Las herramientas de Google son un grupo de aplicaciones y servicios digitales diseñados por Google para facilitar tareas como buscar información, comunicarse, estudiar y trabajar además de organizarse y en general ser utiles. Entre las más conocidas se encuentran Google Drive, Gmail, Google Docs, Google Maps, Google Classroom y Google Calendar. Son utiles porque permiten acceder fácilmente a información, compartir archivos, trabajar en equipo y organizar tareas desde distintos dispositivos. Además, muchas de ellas están conectadas entre sí, lo que facilita el trabajo y el aprendizaje tanto en la escuela como en casa . Para sacarles partido, debemos aprender a utilizar sus funciones, organizar nuestros archivos, compartir documentos de forma segura y aprovechar sus herramientas colaborativas. De esta manera, podemos mejorar nuestra productividad y hacer un uso más eficiente de estas tecnologías.
 
 <img width="1864" height="1200" alt="image" src="https://github.com/user-attachments/assets/9cb66774-f07e-41f5-8765-64d292a59147" />
 
 
 ## Procesador de Textos.
+
+Un procesador de textos es una herramienta digital que permite crear, edita y guardar documentos escritos en un ordenador, como trabajos, informes, cartas o apuntes. Algunos de los más conocidos son Microsoft Word y Google Docs , facilitan la elaboración de documentos con sus herramientas , permite corregir errores, organizar la información y añadir elementos como imágenes, tablas o títulos. Además, muchos procesadores de textos permiten compartir documentos y trabajar en equipo en tiempo real con tu equipo. Por lo que debemos aprender a utilizar sus funciones de formato, revisar la ortografía y la gramática, organizar bien el contenido y guardar nuestros documentos de forma segura. Así podemos crear textos más claros, ordenados y profesionales.
+
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/aed72936-45d2-45ad-ba90-5c6d627c18a3" />
+
+
+## Formularios
+
+Los formularios de Google o Google Forms son una herramienta que permite crear encuestas, cuestionarios y preguntas para recoger respuestas de otras personas de forma sencilla. Se pueden usar para hacer trabajos, conocer opiniones, organizar información de estudios o incluso realizar pequeños exámenes. Son buenos porque permiten recopilar , ordenar y corregir respuestas automáticamente, ahorran tiempo y analizan los resultados fácilmente. Además, se pueden compartir mediante un enlace y responder desde cualquier dispositivo con Internet. Para utilizarlos bien, debemos crear preguntas claras usando sus herramientas, elegir el tipo de respuesta adecuado y organizar el formulario para que sea fácil de completar. Así podemos recoger información de manera rápida y ordenada, sin necesidad de hacerlo todo manualmente.
+
+<img width="528" height="367" alt="image" src="https://github.com/user-attachments/assets/39f70ceb-2065-407a-9110-367487e7ae7b" />
