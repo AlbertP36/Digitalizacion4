@@ -57,7 +57,11 @@ Inkscape es un programa de edición de imagen y gráficos vectoriales digital, g
 
 ### Dibujo con Inkscape.
 
-El dibujo con Inkscape se realiza mediante gráficos vectoriales, utilizando herramientas como líneas, curvas, formas geométricas y colores para crear diferentes ilustraciones y diseños. Permite dibujar desde figuras sencillas hasta imágenes más elaboradas, añadiendo detalles, textos y efectos. Una de sus principales ventajas es que se pueden ampliar o reducir los dibujos sin perder calidad. Además, permite modificar los colores, cambiar las formas, mover los objetos y corregir los dibujos fácilmente. Es un programa muy útil para crear logotipos, carteles, iconos, ilustraciones y otros diseños digitales. Para aplicar estos conocimientos hicimos la siguiente practica , retocar la foto de un Panda que nos dio el profesor para que se parezca al que se muestra en la segunda imagen , después el profesor nos dio una foto de el logo de Batman y con ella había que dibujar el contorno y rellenarla de color azul.
+El dibujo con Inkscape se realiza mediante gráficos vectoriales, utilizando herramientas como líneas, curvas, formas geométricas y colores para crear diferentes ilustraciones y diseños. Permite dibujar desde figuras sencillas hasta imágenes más elaboradas, añadiendo detalles, textos y efectos. Una de sus principales ventajas es que se pueden ampliar o reducir los dibujos sin perder calidad. Además, permite modificar los colores, cambiar las formas, mover los objetos y corregir los dibujos fácilmente. Es un programa muy útil para crear logotipos, carteles, iconos, ilustraciones y otros diseños digitales. 
+
+#### Practica
+
+Para aplicar estos conocimientos hicimos la siguiente practica , retocar la foto de un Panda que nos dio el profesor para que se parezca al que se muestra en la segunda imagen , después el profesor nos dio una foto de el logo de Batman y con ella había que dibujar el contorno y rellenarla de color azul.
 
 <img width="794" height="771" alt="image" src="https://github.com/user-attachments/assets/c18f7f61-565d-4b1d-921f-03038ca6503a" />
 <img width="449" height="381" alt="image" src="https://github.com/user-attachments/assets/af8983c6-bd5f-4cb2-bfd2-378151609111" />
@@ -68,7 +72,12 @@ El dibujo con Inkscape se realiza mediante gráficos vectoriales, utilizando her
 
 ### Vectorizacion con Inkscape.
 
-La vectorización con Inkscape consiste en convertir una imagen normal, como una fotografía o un dibujo, en una imagen vectorial formada por líneas, curvas y formas. Este proceso permite ampliar o reducir la imagen sin que pierda calidad. Inkscape dispone de una herramienta llamada «Vectorizar mapa de bits», que permite transformar imágenes en vectores de forma automática. También se pueden modificar los colores, las formas y los detalles para conseguir el resultado deseado. Es una función muy útil para convertir dibujos, crear logotipos y mejorar imágenes para utilizarlas en diferentes diseños.
+La vectorización con Inkscape consiste en convertir una imagen normal, como una fotografía o un dibujo, en una imagen vectorial formada por líneas, curvas y formas. Este proceso permite ampliar o reducir la imagen sin que pierda calidad. Inkscape dispone de una herramienta llamada «Vectorizar mapa de bits», que permite transformar imágenes en vectores de forma automática. También se pueden modificar los colores, las formas y los detalles para conseguir el resultado deseado. Es una función muy útil para convertir dibujos, crear logotipos y mejorar imágenes para utilizarlas en diferentes diseños. 
+
+#### Practica
+
+Para aplicar lo que nos enseño el profesor en clase hicieron una practica de
+
 
 ## Proyecto puerta.
 
