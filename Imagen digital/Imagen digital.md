@@ -57,7 +57,14 @@ Inkscape es un programa de edición de imagen y gráficos vectoriales digital, g
 
 ### Dibujo con Inkscape.
 
-El dibujo con Inkscape se realiza mediante gráficos vectoriales, utilizando herramientas como líneas, curvas, formas geométricas y colores para crear diferentes ilustraciones y diseños. Permite dibujar desde figuras sencillas hasta imágenes más elaboradas, añadiendo detalles, textos y efectos. Una de sus principales ventajas es que se pueden ampliar o reducir los dibujos sin perder calidad. Además, permite modificar los colores, cambiar las formas, mover los objetos y corregir los dibujos fácilmente. Es un programa muy útil para crear logotipos, carteles, iconos, ilustraciones y otros diseños digitales.
+El dibujo con Inkscape se realiza mediante gráficos vectoriales, utilizando herramientas como líneas, curvas, formas geométricas y colores para crear diferentes ilustraciones y diseños. Permite dibujar desde figuras sencillas hasta imágenes más elaboradas, añadiendo detalles, textos y efectos. Una de sus principales ventajas es que se pueden ampliar o reducir los dibujos sin perder calidad. Además, permite modificar los colores, cambiar las formas, mover los objetos y corregir los dibujos fácilmente. Es un programa muy útil para crear logotipos, carteles, iconos, ilustraciones y otros diseños digitales. Para aplicar estos conocimientos hicimos la siguiente practica , retocar la foto de un Panda que nos dio el profesor para que se parezca al que se muestra en la segunda imagen , después el profesor nos dio una foto de el logo de Batman y con ella había que dibujar el contorno y rellenarla de color azul.
+
+<img width="794" height="771" alt="image" src="https://github.com/user-attachments/assets/c18f7f61-565d-4b1d-921f-03038ca6503a" />
+<img width="449" height="381" alt="image" src="https://github.com/user-attachments/assets/af8983c6-bd5f-4cb2-bfd2-378151609111" />
+<img width="702" height="621" alt="image" src="https://github.com/user-attachments/assets/8540c211-9685-4e86-9ffb-e480b0ecad49" />
+<img width="780" height="380" alt="image" src="https://github.com/user-attachments/assets/301c015f-a910-45a3-971e-a5358ab22112" />
+<img width="1920" height="935" alt="image" src="https://github.com/user-attachments/assets/b63007d6-c837-4d0b-90c9-4032d86b7931" />
+
 
 ### Vectorizacion con Inkscape.
 
