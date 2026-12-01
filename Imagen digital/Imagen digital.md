@@ -51,9 +51,11 @@ En este proyecto el profesor nos proporciona 2 imágenes , una de unas ramas con
 
 ## Inkscape.
 
-GIMP es un programa de edición de imágenes digitales, gratuito y de código abierto. Se utiliza principalmente para retocar fotografías, crear diseños y modificar imágenes. Es una alternativa gratuita a otros programas de edición gratis y fiable, como Adobe Photoshop. GIMP permite muchas funciones, como recortar imágenes, cambiar su tamaño, modificar los colores, ajustar el brillo y el contraste, eliminar fondos y añadir textos o efectos especiales . Una de sus características más importantes es que trabaja con capas, que permiten editar diferentes partes de una imagen por separado sin modificar el resto. También dispone de muchas herramientas y filtros que facilitan la edición y la creación de imágenes. Este programa puede utilizarse tanto para trabajos sencillos, como mejorar una fotografía, como para proyectos más elaborados, como crear carteles, logotipos o dibujos digitales .Además, GIMP es compatible con diferentes formatos de imagen, como JPG, PNG y GIF, y está disponible para varios sistemas operativos, como Windows y Linux. Haz un texto casi igual o algo mas extendido hablando de Inkscape
+Inkscape es un programa de edición de imagen y gráficos vectoriales digital, gratuito y de código abierto. Se utiliza principalmente para crear y modificar dibujos, logotipos y para diseño gráfico. Es una alternativa gratuita y fiable a otros programas de diseño, como Adobe Illustrator. Inkscape permite realizar muchas funciones, como dibujar formas geométricas, crear líneas y curvas, modificar colores, cambiar el tamaño de los objetos, añadir textos y aplicar diferentes efectos y texturas. Una de sus características más importantes es que trabaja con gráficos vectoriales, lo que permite ampliar o reducir las imágenes sin perder calidad ni nitidez. También dispone de numerosas herramientas que facilitan la creación y edición de diseños, como la herramienta de dibujo a mano alzada, la edición de nodos y la posibilidad de combinar diferentes formas y figuras. Este programa puede utilizarse tanto para trabajos sencillos, como crear dibujos o modificar imágenes, como para proyectos más elaborados, como diseñar carteles, logotipos, iconos, ilustraciones o tarjetas. Además, Inkscape es compatible con diferentes formatos de archivo, como SVG, PNG, PDF, y está disponible para varios sistemas operativos, como Windows y Linux.
 
-![Uploading image.png…]()
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/46da5220-ce63-4da4-9606-deddc4d84850" />
+
+
 
 
 
