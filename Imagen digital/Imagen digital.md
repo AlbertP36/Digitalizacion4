@@ -76,11 +76,18 @@ La vectorización con Inkscape consiste en convertir una imagen normal, como una
 
 #### Practica
 
-Para aplicar lo que nos enseño el profesor en clase hicieron una practica de
+Para aplicar lo que nos enseño el profesor en clase hicieron una practica de vectorizado usando el escudo de España. (Yo no la tengo)
 
+<img width="588" height="991" alt="image" src="https://github.com/user-attachments/assets/e408703f-6169-4a11-ac0d-d03a666b878f" />
 
 ## Proyecto puerta.
 
-Como proyecto final del apartado de Imagen Digital , el profesor nos propuso el proyecto final de
+Como proyecto final del apartado de Imagen Digital para aplicar todos los conocimientos aprendidos el profesor nos propuso el proyecto final de este apartado : Diseñar digitalmente usando Inkscape y GIMP un cartel para pegarse en la puerta del taller de robótica y ser expuesto , era necesario que no estuviera pixelado , para ello había que vectorizarlo y poner la resolución adecuada , era necesario que el diseño fuese original y en caso de usar elementos protegidos por una licencia de creative commons se debía apuntar y no se debía pedir demasiada ayuda al profesor , era importante que el diseño contuviese algunos elementos como el logotipo de la Junta de Andalucía o el Logo del Az-Zait ambos proporcionados por el profesor también era importante añadir elementos de la WRO o relacionados con la robótica y dejar el diseño bonito y detallado , además también había que usar una fuente customizada para las letras y que cumpliera las dimensiones para la puerta. Como referencia teníamos el ejemplo de el cartel del aula del futuro.
+
+<img width="743" height="991" alt="image" src="https://github.com/user-attachments/assets/65f48e5f-1dea-4745-b4cf-785cb4b1b2c6" />
+<img width="689" height="431" alt="image" src="https://github.com/user-attachments/assets/41a80b39-b562-45af-be89-8e18a4dbbae9" />
+<img width="771" height="628" alt="image" src="https://github.com/user-attachments/assets/3c74f9cb-cacd-414b-82dd-765d9717a61e" />
+<img width="701" height="991" alt="image" src="https://github.com/user-attachments/assets/260637fd-347e-4177-9190-2da8f435595f" />
+
 
 
