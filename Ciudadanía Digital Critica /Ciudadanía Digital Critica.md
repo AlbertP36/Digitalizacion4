@@ -4,6 +4,7 @@ Una sociedad digital crítica es aquella donde en la que las personas utilizan l
 
 <img width="880" height="500" alt="image" src="https://github.com/user-attachments/assets/d7976ef5-5794-4083-9af1-804c4c1ef325" />
 
+
 ## Fake News.
 
 Las fake news, o noticias falsas en español, son informaciones engañosas o inventadas que se difunden a través de Internet, redes sociales y otros medios con el objetivo de confundir, manipular o influir en las personas.
@@ -23,6 +24,7 @@ https://docs.google.com/document/d/19Kwpj5_27By17lZ3zYacAmRJ7DqXjDyj8up9vA5cYOE/
 <img width="590" height="580" alt="image" src="https://github.com/user-attachments/assets/420ddef4-321a-4fdd-9203-01086e178b3a" />
 
 <img width="1484" height="991" alt="image" src="https://github.com/user-attachments/assets/f0cb4bee-88bf-4df4-b84e-c823d0d51fe7" />
+
 
 ## Encriptacion.
 
