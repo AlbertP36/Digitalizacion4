@@ -12,7 +12,7 @@ GIMP es un programa de edición de imágenes digitales, gratuito y de código ab
 
 ### Proyecto 1 : Tuneado de zapatilla.
 
-La practica consiste en tunear y Re colorear una zapatilla, seleccionando zonas de color similar y luego cambiando su color o modificando su textura usando las herramientas de GIMP como y las texturas que podemos coger de pixabay o usar las que da el profesor de base en la practica . Esta practica nos enseña lo básico de GIMP y a usar mapas de capas .
+La practica consiste en tunear y Re colorear una zapatilla, seleccionando zonas de color similar y luego cambiando su color o modificando su textura usando las herramientas de GIMP como y las texturas que podemos coger de pixabay o usar las que da el profesor de base en la practica . Esta practica nos enseña lo básico de GIMP y a usar mapas de capas . (No puedo encontrar la imagen de la zapatilla original)
 
 <img width="655" height="544" alt="image" src="https://github.com/user-attachments/assets/ad2739a1-3e30-4886-a944-97716eeb2a6f" />
 
