@@ -12,7 +12,7 @@ Un procesador de textos es una herramienta digital que permite crear, edita y gu
 <img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/aed72936-45d2-45ad-ba90-5c6d627c18a3" />
 
 
-## Formularios
+## Formularios.
 
 Los formularios de Google o Google Forms son una herramienta que permite crear encuestas, cuestionarios y preguntas para recoger respuestas de otras personas de forma sencilla. Se pueden usar para hacer trabajos, conocer opiniones, organizar información de estudios o incluso realizar pequeños exámenes. Son buenos porque permiten recopilar , ordenar y corregir respuestas automáticamente, ahorran tiempo y analizan los resultados fácilmente. Además, se pueden compartir mediante un enlace y responder desde cualquier dispositivo con Internet. Para utilizarlos bien, debemos crear preguntas claras usando sus herramientas, elegir el tipo de respuesta adecuado y organizar el formulario para que sea fácil de completar. Así podemos recoger información de manera rápida y ordenada, sin necesidad de hacerlo todo manualmente.
 
