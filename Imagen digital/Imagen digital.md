@@ -37,7 +37,7 @@ En esta practica hay que buscar una imagen de una persona en Pixabay que sea ade
 
 ### Proyecto 4 : Retrato en blanco y negro.
 
-En esta practica hay que buscar una imagen de una persona en Pixabay que sea adecuada para la tarea, usando las herramientas de GIMP hay que
+En esta practica hay que buscar una imagen de una persona en Pixabay que sea adecuada para la tarea, usando las herramientas de GIMP hay que cambiar la tonalidad de la imagen y usando el Umbral hay que ponerla en blanco y negro , (No tengo este proyecto acabado).
 
 ### Proyecto 5 : Selección por colores: ramas y nubes.
 
