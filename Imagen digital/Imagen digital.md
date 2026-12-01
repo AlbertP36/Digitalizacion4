@@ -21,10 +21,10 @@ La practica consiste en tunear y Re colorear una zapatilla, seleccionando zonas 
 
 La practica consiste en tunear , retocar y cambiar o añadir elementos de la ciudad en la que nos dan , seleccionando zonas y cambiándolas por ejemplo quitar unos cables de trasmisión o quitar un a puerta para poner una pared para esto se usan las herramientas de GIMP , tenemos que poner imágenes para modificar la ciudad que tenemos que coger de pixabay . Esta practica nos enseña los retoques avanzados .
 
-<img width="650" height="550" alt="image" src="https://github.com/user-attachments/assets/d9e622d2-ef15-4b58-8b1b-c3390299c748" />
+<img width="1486" height="991" alt="image" src="https://github.com/user-attachments/assets/d9e622d2-ef15-4b58-8b1b-c3390299c748" />
 
 
-<img width="650" height="550" alt="image" src="https://github.com/user-attachments/assets/68b48ad9-f4da-43e1-815f-6faac889f573" />
+<img width="1486" height="991" alt="image" src="https://github.com/user-attachments/assets/68b48ad9-f4da-43e1-815f-6faac889f573" />
 
 
 ### Proyecto 3 : Silueta.
