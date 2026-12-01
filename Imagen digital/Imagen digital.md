@@ -55,8 +55,13 @@ Inkscape es un programa de edición de imagen y gráficos vectoriales digital, g
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/46da5220-ce63-4da4-9606-deddc4d84850" />
 
+### Dibujo con Inkscape.
 
+El dibujo con Inkscape se realiza mediante gráficos vectoriales, utilizando herramientas como líneas, curvas, formas geométricas y colores para crear diferentes ilustraciones y diseños. Permite dibujar desde figuras sencillas hasta imágenes más elaboradas, añadiendo detalles, textos y efectos. Una de sus principales ventajas es que se pueden ampliar o reducir los dibujos sin perder calidad. Además, permite modificar los colores, cambiar las formas, mover los objetos y corregir los dibujos fácilmente. Es un programa muy útil para crear logotipos, carteles, iconos, ilustraciones y otros diseños digitales.
 
+### Vectorizacion con Inkscape.
+
+La vectorización con Inkscape consiste en convertir una imagen normal, como una fotografía o un dibujo, en una imagen vectorial formada por líneas, curvas y formas. Este proceso permite ampliar o reducir la imagen sin que pierda calidad. Inkscape dispone de una herramienta llamada «Vectorizar mapa de bits», que permite transformar imágenes en vectores de forma automática. También se pueden modificar los colores, las formas y los detalles para conseguir el resultado deseado. Es una función muy útil para convertir dibujos, crear logotipos y mejorar imágenes para utilizarlas en diferentes diseños.
 
 
 
