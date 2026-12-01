@@ -29,7 +29,7 @@ https://docs.google.com/forms/d/1XEOpzhP0GGdzg7kR3TdbMMxdqN3UQVPQHC5uVV8e41Y/edi
 
 Las hojas de cálculo son herramientas digitales que permiten organizar, calcular y analizar datos mediante una tabla formada por filas y columnas. En ellas se pueden introducir números, textos, fechas y fórmulas, lo que facilita realizar operaciones y mantener la información ordenada. Algunos ejemplos conocidos son Microsoft Excel o Google Sheets. Son muy útiles porque permiten realizar cálculos de forma automática y sin errores , crear gráficos, organizar datos y comparar información sin tener que hacerlo todo a mano. Se utilizan en muchos ámbitos, como los estudios, las empresas, la economía o la organización personal. Además, ofrecen funciones que permiten trabajar con grandes cantidades de datos y obtener resultados rápidamente. Para utilizarlas correctamente, es importante aprender a manejar las celdas, las fórmulas, las funciones y los gráficos, además de saber organizar la información de forma clara. También es recomendable revisar los datos introducidos para evitar errores en los cálculos. De esta manera, las hojas de cálculo nos ayudan a trabajar de forma más ordenada, rápida y eficiente.
 
-## Practica 
+### Practica 
 
 (Actualmente no he empezado a hacer la practica por tal de completar este mismo cuaderno , actualizare esta sección cuando la acabe el próximo día de clase).
 
