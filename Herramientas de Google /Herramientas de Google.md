@@ -16,4 +16,10 @@ Un procesador de textos es una herramienta digital que permite crear, edita y gu
 
 Los formularios de Google o Google Forms son una herramienta que permite crear encuestas, cuestionarios y preguntas para recoger respuestas de otras personas de forma sencilla. Se pueden usar para hacer trabajos, conocer opiniones, organizar información de estudios o incluso realizar pequeños exámenes. Son buenos porque permiten recopilar , ordenar y corregir respuestas automáticamente, ahorran tiempo y analizan los resultados fácilmente. Además, se pueden compartir mediante un enlace y responder desde cualquier dispositivo con Internet. Para utilizarlos bien, debemos crear preguntas claras usando sus herramientas, elegir el tipo de respuesta adecuado y organizar el formulario para que sea fácil de completar. Así podemos recoger información de manera rápida y ordenada, sin necesidad de hacerlo todo manualmente.
 
+### Practica
+
+Como practica el profesor nos puso la tarea de crear uno de estos formularios auto corregibles de Google para recordar como se hacían , buscando información en internet tenias que poner 10 preguntas sobre: el certificado digital , la obsolescencia programada , criptomonedas y el Sesgo algorítmico e ideológico en la IA. Usando para esto todos los modelos de preguntas disponibles : Tipo respuesta corta , tipo párrafo , tipo opciones o desplegable , tipo casillas de verificación , tipo subir archivos y tipo fecha . Una vez listo y con todo lo imprescindible se le manda a 2 compañeros para que lo hagan y después se corrija .
+
+https://docs.google.com/forms/d/1XEOpzhP0GGdzg7kR3TdbMMxdqN3UQVPQHC5uVV8e41Y/edit
+
 <img width="528" height="367" alt="image" src="https://github.com/user-attachments/assets/39f70ceb-2065-407a-9110-367487e7ae7b" />
