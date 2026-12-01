@@ -7,7 +7,7 @@ La lectura guiada consiste en que el profesor acompañe a los alumnos durante la
 
 ## Lectura 1 : Tus bitcoins son claves.
 
-El texto proporcionado por el profesor para que hagamos las actividades que se incluyen en
+El texto proporcionado por el profesor trata sobre los Bitcoins , sobre todo del gran valor que tienen y la complejidad de acceder a una cuenta con BitCoins ya que estas tienen un sistema de seguridad bastante duro , y de eso trata el texto , de propietarios legítimos que perdieron el acceso a su monedero de BitCoins por diferentes motivos , este texto ayuda a concienciarse sobre los riesgos y beneficios de ser poseedor de BitCoins ya que aunque son valiosos se pueden perder si no tienes cautela. Después de leer el texto el profesor hizo algunas preguntas orales para acabar el proceso de la lectura (No consigo recordarlas).
 
 <img width="2400" height="1600" alt="image" src="https://github.com/user-attachments/assets/7d10c062-70a4-4f9d-881d-951d334fd3c2" />
 
